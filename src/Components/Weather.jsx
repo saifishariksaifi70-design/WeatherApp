@@ -66,6 +66,11 @@ const Weather = () => {
                 <input type="text" placeholder='Enter Your City' 
                 value={city}
                 onChange={handlesearchChange}
+                onKeyDown={(e) => {
+                    if(e.key === "Enter"){
+                        getWeatherData();
+                    }
+                }}
                 className='px-4 py-2 w-full
                 bg-white/20 placeholder-gray-700 text-black border-2 border-gray-700 rounded-2xl
                 focus:outline-none focus:ring-1 focus:ring-blue-800' 
